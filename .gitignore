@@ -1,0 +1,16 @@
+# Python
+python/.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Node
+node/node_modules/
+
+# General
+.env
+.env.*
+dist/
+build/
+coverage/
+.DS_Store
