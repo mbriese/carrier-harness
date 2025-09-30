@@ -3,6 +3,7 @@ python/.venv/
 __pycache__/
 *.pyc
 .python-version
+.python-cache/
 
 # Node
 node/node_modules/
